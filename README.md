@@ -6,12 +6,12 @@ A standalone offline tool for generating per-client Hudu company overview dashbo
 
 | File | Purpose |
 |------|---------|
-| `varay-dashboard-generator.html` | Form-based generator — fill in client details, toggle security stack, generate and copy HTML |
-| `varay-client-dashboard-v4.html` | Static template — manual version for clients where you prefer to edit HTML directly |
+| `dashboard-generator.html` | Form-based generator — fill in client details, toggle security stack, generate and copy HTML |
+| `client-dashboard-v4.html` | Static template — manual version for clients where you prefer to edit HTML directly |
 
 ## How to Use — Generator
 
-1. Open `varay-dashboard-generator.html` in any browser (no server needed — fully offline)
+1. Open `dashboard-generator.html` in any browser (no server needed — fully offline)
 2. Fill in the client name and all environment details
 3. Toggle the security stack tools that are active for this client
 4. Click **⚡ Generate Dashboard HTML**
@@ -20,7 +20,7 @@ A standalone offline tool for generating per-client Hudu company overview dashbo
 
 ## How to Use — Import Existing Client
 
-1. Open `varay-dashboard-generator.html`
+1. Open `dashboard-generator.html`
 2. Click **📤 Import JSON** and select the client's saved `.json` file
 3. All fields repopulate automatically
 4. Make changes, regenerate, copy back into Hudu
